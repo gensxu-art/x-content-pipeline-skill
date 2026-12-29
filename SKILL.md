@@ -222,6 +222,35 @@ More slotting rules:
 - Numbering runs sequentially; skipped numbers are never backfilled; check the
   series ledger before assigning a new number to avoid collisions.
 
+## Test layer (feedback probes, runs beside the curated line)
+
+The curated line above is hypothesis-driven: topics are chosen, drafted and
+scored before anyone sees them. That alone under-tests the market. Run a
+**test layer** beside it whose only job is measuring feedback.
+
+- **Volume & cost.** A fixed small batch per day (e.g. 6), in deliberately
+  cheap forms: a one-line opinion, a quote-post of a hot post plus one line of
+  your own, a stock GIF with a fresh caption, a one-line hands-on tool note, a
+  real-data video (e.g. a satellite timelapse from free public sources).
+- **One variable per post.** Rotate sub-directions (per content line: memes,
+  tools, opinions, quick event takes). Each test post varies exactly one
+  thing — topic *or* format, never both — so the result is attributable.
+- **Light review only.** The 9-item hook checklist still applies; the test
+  layer skips multi-version drafting and the full 100-point table. Speed of
+  feedback beats polish.
+- **Selection-stage handling.** The twice-daily reviews list test-layer picks
+  in their own section, each labeled with the variable it tests. Test posts
+  never displace curated slots.
+- **Verdict by data.** Judge each test post after a fixed window (e.g. 48h)
+  on views plus engagement from verified/peer accounts. Weekly review:
+  sub-directions that drew real numbers graduate into the curated line's
+  capacity; sub-directions that drew nothing are cut.
+- **Run it as a time-boxed pilot** (e.g. two weeks) with a scheduled go/no-go
+  review at the end; the owner decides whether it stays.
+- **Volume discipline.** The test layer is a feedback loop, not a volume
+  play: never scale it into mass-posting patterns that endanger the account's
+  standing with the platform.
+
 ## Review loop (after posting)
 
 - Fill actual exposure/engagement back into the pool's used zone.
