@@ -84,6 +84,23 @@ check (Stage 2) has something to check against.
 Handoff to Stage 2: selected topics with their 借势 / 只做 annotations plus
 image/video requirements attached.
 
+### Language mix and quality gate (owner rules)
+
+- **Intersperse native-language posts.** The daily featured lineup must
+  include at least 3 posts in the account's native language of the
+  viewpoint / current-affairs-story / resonance type (the "manifesto and
+  story" line), spread across the current-affairs and AI/viewpoint slots.
+  An all-English, all-tool-news lineup is a known failure mode ("too dry"):
+  tool announcements inform, stories resonate. Skeletons label each such
+  post and state the language share in the summary line. These posts pass
+  the same story gate and criteria — no translations or empty opinion
+  pieces as filler.
+- **Quality gate.** Featured slots take only drafts scoring ≥80 on the
+  100-point rubric. A 70-something draft is demoted to the test layer or
+  held in the pool — never slotted to fill the quota. If a line can't fill
+  its slots at ≥80, report the gap and run short; padding is worse than a
+  missing slot.
+
 ## Stage 2 — Drafting （编辑） + Scoring & Selection （主编）
 
 ### Drafting rules
