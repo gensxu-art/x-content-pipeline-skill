@@ -100,6 +100,15 @@ image/video requirements attached.
   held in the pool — never slotted to fill the quota. If a line can't fill
   its slots at ≥80, report the gap and run short; padding is worse than a
   missing slot.
+- **Imitate before inventing.** Default sourcing is proven posts in the
+  vertical: take a post that already performed, keep its topic, structure,
+  hook and rhythm, and rebuild it with your own material and wording. Every
+  such candidate names its source post and its metrics. Original writing is
+  reserved for the owner's own theses and first-hand tests actually run.
+  Fabricated "slice of life" stories are rejected by default. Carry the
+  topic/structure/gag one-to-one if useful, but never copy the source text
+  verbatim — rewrite it in your own voice with your own assets (verbatim
+  duplication is also what platform duplicate-content systems flag).
 - **Probe widely inside the vertical.** Don't bet the account on a few
   curated picks: maintain a subtopic matrix per line (e.g. for an AI line:
   tool test / failure-avoidance / head-to-head comparison / roundup /
