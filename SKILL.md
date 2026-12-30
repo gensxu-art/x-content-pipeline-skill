@@ -100,6 +100,15 @@ image/video requirements attached.
   held in the pool — never slotted to fill the quota. If a line can't fill
   its slots at ≥80, report the gap and run short; padding is worse than a
   missing slot.
+- **Probe widely inside the vertical.** Don't bet the account on a few
+  curated picks: maintain a subtopic matrix per line (e.g. for an AI line:
+  tool test / failure-avoidance / head-to-head comparison / roundup /
+  workflow tutorial / people story / data post / hot-take comment) and
+  rotate candidates across its cells. Each review reports probe coverage —
+  which cells produced candidates, which have been empty for two rounds.
+  Volume lives in the test layer; the featured line only takes what the
+  data or an ≥80 score promotes. Richness comes from covering the matrix,
+  not from repeating the cell that worked last time.
 
 ## Stage 2 — Drafting （编辑） + Scoring & Selection （主编）
 
